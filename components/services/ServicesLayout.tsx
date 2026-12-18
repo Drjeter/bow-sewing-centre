@@ -20,7 +20,6 @@ const ServicesLayout = () => {
           <div className="flex items-center gap-6">
             <Link to="/services" className={navLinkClasses('/services')}>Home</Link>
             <Link to="/services/list" className={navLinkClasses('/services/list')}>Services</Link>
-            <Link to="/services/gallery" className={navLinkClasses('/services/gallery')}>Gallery</Link>
             <Link to="/services/contact" className={navLinkClasses('/services/contact')}>Contact</Link>
           </div>
         </nav>

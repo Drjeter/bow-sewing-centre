@@ -21,7 +21,7 @@ const UniformsLayout = () => {
           </Link>
           <div className="flex items-center gap-4 text-lg">
             <Link to="/uniforms" className={navLinkClasses('/uniforms', true)}>Home</Link>
-            <Link to="/uniforms/schools" className={navLinkClasses('/uniforms/schools')}>Schools</Link>
+            <Link to="/uniforms/enquire" className={navLinkClasses('/uniforms/enquire')}>Enquire</Link>
           </div>
         </nav>
       </header>

@@ -1,15 +1,13 @@
 
 import React from 'react';
-import { HashRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Navigate, Routes, Route } from 'react-router-dom';
 import LandingPage from './components/LandingPage';
 import UniformsLayout from './components/uniforms/UniformsLayout';
 import UniformsHome from './components/uniforms/UniformsHome';
-import UniformsProducts from './components/uniforms/UniformsProducts';
-import SchoolListPage from './components/uniforms/SchoolListPage';
+import UniformsEnquiry from './components/uniforms/UniformsEnquiry';
 import ServicesLayout from './components/services/ServicesLayout';
 import ServicesHome from './components/services/ServicesHome';
 import ServicesList from './components/services/ServicesList';
-import ServicesGallery from './components/services/ServicesGallery';
 import ServicesContact from './components/services/ServicesContact';
 
 function App() {
@@ -21,15 +19,17 @@ function App() {
         {/* Uniforms Mini-Site Routes */}
         <Route path="/uniforms" element={<UniformsLayout />}>
           <Route index element={<UniformsHome />} />
-          <Route path="schools" element={<SchoolListPage />} />
-          <Route path="schools/:schoolId" element={<UniformsProducts />} />
+          <Route path="enquire" element={<UniformsEnquiry />} />
+          {/* Catalogue hidden until the shop supplies real schools, items and prices */}
+          <Route path="schools/*" element={<Navigate to="/uniforms/enquire" replace />} />
         </Route>
 
         {/* Services Mini-Site Routes */}
         <Route path="/services" element={<ServicesLayout />}>
           <Route index element={<ServicesHome />} />
           <Route path="list" element={<ServicesList />} />
-          <Route path="gallery" element={<ServicesGallery />} />
+          {/* Gallery hidden until the shop supplies real photos */}
+          <Route path="gallery" element={<Navigate to="/services" replace />} />
           <Route path="contact" element={<ServicesContact />} />
         </Route>
       </Routes>

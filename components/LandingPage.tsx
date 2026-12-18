@@ -21,10 +21,10 @@ const LandingPage = () => {
             <img src="/images/hero/uniform-shop-hero.png" alt="School uniforms" className="absolute inset-0 w-full h-full object-cover"/>
             <div className="absolute inset-0 bg-uniform-navy bg-opacity-60 group-hover:bg-opacity-70 transition-opacity duration-300"></div>
             <div className="relative h-full flex flex-col items-center justify-center text-center p-6 text-white">
-              <h2 className="text-3xl font-extrabold mb-2">School Uniforms Shop</h2>
+              <h2 className="text-3xl font-extrabold mb-2">School Uniforms</h2>
               <p className="text-lg font-light mb-4">High-quality uniforms for Bow families</p>
               <span className="mt-4 bg-white text-uniform-navy font-semibold py-2 px-6 rounded-full shadow-lg group-hover:bg-gray-200 transition-colors">
-                Enter Shop
+                View Uniforms
               </span>
             </div>
           </div>

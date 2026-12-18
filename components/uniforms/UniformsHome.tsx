@@ -18,10 +18,10 @@ const UniformsHome = () => {
             Providing durable, comfortable, and affordable schoolwear. We are proud to be your local uniform supplier.
           </p>
           <Link
-            to="/uniforms/schools"
+            to="/uniforms/enquire"
             className="mt-8 inline-block bg-white text-uniform-navy font-bold text-lg py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-transform transform hover:scale-105"
           >
-            Browse by School
+            Ask About Uniforms
           </Link>
         </div>
       </section>
